@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 1. Crie um programa onde o usuário possa cadastrar estudantes sem limites, e, em seguida, Se o usuário digitar "PARE" o programa deve exibir a quantidade de estudantes cadastrados e a lista com cada um deles. 
+
+        let estudantes = [];
+        let name;
+
+        while (true) {
+            name = prompt('Digite o nome do estudante')
+
+            if (name === 'PARE' || name === null) {
+                break;
+            }
+
+            alert('Lista de compras finalizada');
+            estudantes.push(name);
+        }
+
+        alert(estudantes);
+    </script>
+</body>
+
+</html>
